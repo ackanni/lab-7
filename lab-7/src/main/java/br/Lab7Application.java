@@ -1,7 +1,7 @@
-package br.mackenzie.lab_7;
+package br;
 
-import br.mackenzie.lab7.dao.*;
-import br.mackenzie.lab7.model.*;
+import br.mackenzie.lab_7.dao.*;
+import br.mackenzie.lab_7.model.*;
 
 import java.util.List;
 import java.util.Scanner;
